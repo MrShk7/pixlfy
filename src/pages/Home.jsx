@@ -6,6 +6,8 @@ import HowItWorksSection from '../components/home/HowItWorksSection'
 import FAQSection from '../components/home/FAQSection'
 import PhotographySection from '../components/home/PhotographySection'
 import Footer from '../components/home/Footer'
+import '../assets/css/bootstrap.min.css'
+import '../assets/css/home.css'
 
 function Home() {
     return (

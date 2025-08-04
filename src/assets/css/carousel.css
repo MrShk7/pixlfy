@@ -1,0 +1,181 @@
+/* React Responsive Carousel Custom Styles */
+
+/* Override default carousel styles */
+.login-carousel {
+  height: 100% !important;
+}
+
+.login-carousel .carousel {
+  height: 100% !important;
+}
+
+.login-carousel .carousel .slider-wrapper {
+  height: 100% !important;
+}
+
+.login-carousel .carousel .slider {
+  height: 100% !important;
+}
+
+.login-carousel .carousel .slide {
+  height: 100% !important;
+  background: transparent !important;
+}
+
+/* Custom arrow styles */
+.carousel-arrow {
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: none !important;
+  border-radius: 50% !important;
+  width: 40px !important;
+  height: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  z-index: 10 !important;
+  color: #333 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+.carousel-arrow:hover {
+  background: rgba(255, 255, 255, 1) !important;
+  transform: translateY(-50%) scale(1.1) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.carousel-arrow-prev {
+  left: 20px !important;
+}
+
+.carousel-arrow-next {
+  right: 20px !important;
+}
+
+.carousel-arrow svg {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+/* Custom indicator styles */
+.carousel-indicator {
+  width: 12px !important;
+  height: 12px !important;
+  border-radius: 50% !important;
+  border: 2px solid rgba(255, 255, 255, 0.5) !important;
+  background: transparent !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  margin: 0 4px !important;
+  list-style: none !important;
+}
+
+.carousel-indicator:hover {
+  background: rgba(255, 255, 255, 0.3) !important;
+  border-color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.carousel-indicator-selected {
+  background: #fff !important;
+  border-color: #fff !important;
+  transform: scale(1.2) !important;
+}
+
+/* Hide default carousel elements */
+.login-carousel .carousel .control-dots {
+  position: absolute !important;
+  bottom: 20px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  display: flex !important;
+  gap: 8px !important;
+  z-index: 10 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.login-carousel .carousel .control-arrow {
+  display: none !important;
+}
+
+.login-carousel .carousel .control-dots .dot {
+  display: none !important;
+}
+
+/* Slide item styles */
+.carousel-slide-item {
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .carousel-arrow {
+    width: 36px !important;
+    height: 36px !important;
+  }
+  
+  .carousel-arrow svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+  
+  .carousel-arrow-prev {
+    left: 10px !important;
+  }
+  
+  .carousel-arrow-next {
+    right: 10px !important;
+  }
+  
+  .login-carousel .carousel .control-dots {
+    bottom: 15px !important;
+    gap: 6px !important;
+  }
+  
+  .carousel-indicator {
+    width: 10px !important;
+    height: 10px !important;
+  }
+}
+
+/* Touch/Swipe Support */
+.login-carousel .carousel .slider-wrapper {
+  touch-action: pan-y pinch-zoom !important;
+}
+
+/* Accessibility */
+.carousel-arrow:focus,
+.carousel-indicator:focus {
+  outline: 2px solid #007bff !important;
+  outline-offset: 2px !important;
+}
+
+/* Smooth Transitions */
+.login-carousel .carousel .slider {
+  will-change: transform !important;
+}
+
+.login-carousel .carousel .slide {
+  will-change: opacity !important;
+}
+
+/* Override any conflicting styles */
+.login-carousel .carousel * {
+  box-sizing: border-box !important;
+}
+
+.login-carousel .carousel .slider-wrapper.axis-horizontal .slider {
+  display: flex !important;
+}
+
+.login-carousel .carousel .slider-wrapper.axis-horizontal .slider .slide {
+  flex: 0 0 100% !important;
+  width: 100% !important;
+} 

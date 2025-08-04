@@ -1,0 +1,7 @@
+export { default as Login } from './Login'
+export { default as CreateAccount } from './CreateAccount'
+export { default as VerifyOTP } from './VerifyOTP'
+export { default as About } from './About'
+export { default as Profession } from './Profession'
+export { default as AboutStudio } from './AboutStudio'
+export { default as SocialHandles } from './SocialHandles' 
