@@ -27,7 +27,7 @@ const CreateAccount = () => {
   }
 
   return (
-    <div className="page">
+    <div className="page login-page">
       <section className="login-wrapper">
         <div className="login-content-main">
           <div className="login-content">

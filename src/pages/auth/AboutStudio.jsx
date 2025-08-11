@@ -49,7 +49,7 @@ const AboutStudio = () => {
   }
 
   return (
-    <div className="page">
+    <div className="page login login-page">
       <section className="login-wrapper profession-wrapper">
         <div className="login-content-main">
           <div className="login-content">

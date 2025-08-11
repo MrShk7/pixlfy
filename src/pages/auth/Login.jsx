@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import '../../assets/css/Login.css'
 import logo from '../../assets/images/main-Logo.svg'
 import mailIcon from '../../assets/images/mail-icon.svg'
 import LoginSlider from '../../components/LoginSlider'
@@ -26,7 +27,7 @@ const Login = () => {
   }
 
   return (
-    <div className="page">
+    <div className="page login-page">
       <section className="login-wrapper">
         <div className="login-content-main">
           <div className="login-content">

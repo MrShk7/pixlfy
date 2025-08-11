@@ -17,14 +17,14 @@ a {
   text-decoration: unset;
 }
 
-body {
+body .home-page{
   font-family: "Inter-Regular";
 }
 
-p {
+.home-page p {
   margin: 0;
   padding: 0;
-  color: var(--text-color);
+  color: #737480;
   font-size: 20px;
 }
 
@@ -109,7 +109,7 @@ h6 {
 .nav-menu ul li a {
   font-size: 16px;
   font-family: "Inter-Regular";
-  color: var(--primary-color);
+  color: #000;
 }
 
 .nav-menu ul li a.active {
@@ -434,7 +434,7 @@ h6 {
 }
 
 .photography-title p {
-  color: var(--text-color);
+  color: #737480;
   font-size: 20px;
 }
 
@@ -455,11 +455,11 @@ h6 {
   margin-bottom: 10px;
 }
 
-.input-box {
+.home-page .input-box {
   position: relative;
 }
 
-.input-box img {
+.home-page .input-box img {
   position: absolute;
   left: 12px;
   top: 18px;
@@ -467,7 +467,7 @@ h6 {
   filter: invert(1);
 }
 
-.input-box input {
+.home-page .input-box input {
   width: 100%;
   background: unset;
   border: 1px solid #f5f5f579;
@@ -476,12 +476,12 @@ h6 {
   border-radius: 8px;
 }
 
-.input-box input::placeholder {
+.home-page .input-box input::placeholder {
   color: #fff;
   font-size: 16px;
 }
 
-.input-main {
+.home-page .input-main {
   position: relative;
 }
 
@@ -489,7 +489,7 @@ h6 {
    position: relative;
 } */
 
-.input-btn button {
+.home-page .input-btn button {
   background: var(--secoudary-color);
   color: #fff;
   font-size: 14px;

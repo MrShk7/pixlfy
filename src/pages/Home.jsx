@@ -11,7 +11,7 @@ import '../assets/css/home.css'
 
 function Home() {
     return (
-        <div className="page">
+        <div className="page home-page">
             <Header />
             <main>
                 <Banner />
