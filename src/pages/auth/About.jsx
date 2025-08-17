@@ -7,7 +7,7 @@ import googleIcon from '../../assets/images/google-icon.svg'
 import facebookIcon from '../../assets/images/facebook-icon.svg'
 import loginImg from '../../assets/images/login-img.png'
 
-const About = () => {
+export const About = () => {
   const [formData, setFormData] = useState({
     name: '',
     phoneNumber: '',

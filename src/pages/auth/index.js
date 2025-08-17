@@ -1,7 +1,8 @@
-export { default as Login } from './Login'
-export { default as CreateAccount } from './CreateAccount'
-export { default as VerifyOTP } from './VerifyOTP'
-export { default as About } from './About'
-export { default as Profession } from './Profession'
-export { default as AboutStudio } from './AboutStudio'
-export { default as SocialHandles } from './SocialHandles' 
+export * from "./Login";
+export * from "./CreateAccount";
+export * from "./VerifyOTP";
+export * from "./About";
+export * from "./Profession";
+export * from "./AboutStudio";
+export * from "./SocialHandles";
+export * from "./Steps";

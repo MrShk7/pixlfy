@@ -5,7 +5,7 @@ import googleIcon from '../../assets/images/google-icon.svg'
 import facebookIcon from '../../assets/images/facebook-icon.svg'
 import loginImg from '../../assets/images/login-img.png'
 
-const CreateAccount = () => {
+export const CreateAccount = () => {
   const [email, setEmail] = useState('')
   const [isLoading, setIsLoading] = useState(false)
 

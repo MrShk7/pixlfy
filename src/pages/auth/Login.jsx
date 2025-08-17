@@ -5,7 +5,7 @@ import mailIcon from '../../assets/images/mail-icon.svg'
 import LoginSlider from '../../components/LoginSlider'
 import SocialLogin from '../../components/SocialLogin'
 
-const Login = () => {
+export const Login = () => {
   const [email, setEmail] = useState('')
   const [isLoading, setIsLoading] = useState(false)
 

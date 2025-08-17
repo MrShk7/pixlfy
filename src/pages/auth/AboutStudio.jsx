@@ -8,7 +8,7 @@ import googleIcon from '../../assets/images/google-icon.svg'
 import facebookIcon from '../../assets/images/facebook-icon.svg'
 import loginImg from '../../assets/images/login-img.png'
 
-const AboutStudio = () => {
+export const AboutStudio = () => {
   const [formData, setFormData] = useState({
     studioName: '',
     contactPersonName: '',

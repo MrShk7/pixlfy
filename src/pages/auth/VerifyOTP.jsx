@@ -5,7 +5,7 @@ import googleIcon from '../../assets/images/google-icon.svg'
 import facebookIcon from '../../assets/images/facebook-icon.svg'
 import loginImg from '../../assets/images/login-img.png'
 
-const VerifyOTP = () => {
+export const VerifyOTP = () => {
   const [otp, setOtp] = useState(['4', '4', '0', '0', '0', '0'])
   const [isLoading, setIsLoading] = useState(false)
   const [timeLeft, setTimeLeft] = useState(120) // 2 minutes in seconds
@@ -33,7 +33,7 @@ const VerifyOTP = () => {
 
   const handleOtpChange = (index, value) => {
     if (value.length > 1) return // Prevent multiple characters
-    
+
     const newOtp = [...otp]
     newOtp[index] = value
     setOtp(newOtp)
@@ -114,12 +114,12 @@ const VerifyOTP = () => {
                   </div>
                   <div className="account">
                     <p>
-                      Didn't receive the OTP? 
+                      Didn't receive the OTP?
                       {timeLeft > 0 ? (
                         <span> Retry in {formatTime(timeLeft)} m</span>
                       ) : (
-                        <button 
-                          type="button" 
+                        <button
+                          type="button"
                           onClick={handleResendOTP}
                           style={{ background: 'none', border: 'none', color: '#007bff', cursor: 'pointer' }}
                         >

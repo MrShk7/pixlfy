@@ -7,7 +7,7 @@ import googleIcon from '../../assets/images/google-icon.svg'
 import facebookIcon from '../../assets/images/facebook-icon.svg'
 import loginImg from '../../assets/images/login-img.png'
 
-const Profession = () => {
+export const Profession = () => {
   const [formData, setFormData] = useState({
     username: '',
     accountType: 'freelance', // 'freelance' or 'studio'
@@ -68,8 +68,8 @@ const Profession = () => {
                 <div className="input-main-box">
                   <div className="input-box">
                     <label htmlFor="username">User Name</label>
-                    <input 
-                      type="text" 
+                    <input
+                      type="text"
                       id="username"
                       placeholder="Jane Cooper"
                       value={formData.username}
@@ -81,7 +81,7 @@ const Profession = () => {
                   <div className="input-box profession-input">
                     <label>Account Type</label>
                     <div className="account-type">
-                      <div 
+                      <div
                         className={`account-option ${formData.accountType === 'freelance' ? 'active' : ''}`}
                         onClick={() => handleAccountTypeChange('freelance')}
                       >
@@ -90,7 +90,7 @@ const Profession = () => {
                         </span>
                         <span>Freelance</span>
                       </div>
-                      <div 
+                      <div
                         className={`account-option ${formData.accountType === 'studio' ? 'active' : ''}`}
                         onClick={() => handleAccountTypeChange('studio')}
                       >
@@ -103,7 +103,7 @@ const Profession = () => {
                   </div>
                   <div className="input-box select-box">
                     <label htmlFor="profession">Profession</label>
-                    <select 
+                    <select
                       className="form-select"
                       value={formData.profession}
                       onChange={(e) => handleInputChange('profession', e.target.value)}
@@ -120,8 +120,8 @@ const Profession = () => {
                   </div>
                   <div className="input-box years-box">
                     <label htmlFor="experience">Years of Experience</label>
-                    <input 
-                      type="number" 
+                    <input
+                      type="number"
                       id="experience"
                       placeholder="Ex: 4"
                       value={formData.experience}
