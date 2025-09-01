@@ -427,27 +427,27 @@ span.stap {
     gap: 20px;
 }
 
-.control-dots li{
+.control-dots li {
     width: 10px;
     height: 15px;
     border-radius: 50px;
     border: 1px solid #ccc;
 }
 
-li.carousel-indicator-selected{
+li.carousel-indicator-selected {
     background-color: var(--primary-color);
     width: 20px;
     height: 10px;
 }
 
-.carousel .control-dots{
+.carousel .control-dots {
     display: flex;
     align-items: center;
     gap: 10px;
     justify-content: center;
 }
 
-.carousel.carousel-slider{
+.carousel.carousel-slider {
     padding-bottom: 50px;
 }
 
@@ -562,3 +562,107 @@ li.carousel-indicator-selected{
 }
 
 @media (max-width: 767px) {}
+
+
+
+.stap-wrapper {
+    background-color: var(--secondary-color);
+    height: 100vh;
+    padding-top: 55px;
+}
+
+.tabs-wrapper {
+    display: flex;
+    /* align-items: center; */
+    background-color: #fff;
+    max-width: 1000px;
+    margin: auto;
+    justify-content: center;
+    border-radius: 40px;
+}
+
+.left-stap-box ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.left-stap-box ul li span {
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+.left-stap-box ul li h6 {
+    font-size: 14px;
+}
+
+.left-stap-box {
+    padding: 40px;
+    border-right: 1px solid #ddd;
+    width: 30%;
+}
+
+.stap-title-box h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.stap-title-box p {
+    font-size: 14px;
+}
+
+.stap-right-box {
+    padding: 40px;
+    width: 70%;
+}
+
+.stap-wrapper .input-btn button {
+    font-size: 16px;
+    color: #fff;
+    background: var(--primary-color);
+    padding: 18px 32px;
+    border-radius: 12px;
+    display: block;
+    transition: 0.3s ease-in-out;
+    margin-top: 40px;
+    border: 0;
+    cursor: pointer;
+    width: 100%;
+}
+
+.stap-wrapper .input-btn button.back {
+    background: unset;
+    width: auto;
+    border: 1px solid #00000018;
+}
+
+.stap-wrapper .input-btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.stap-wrapper .photos {
+    padding: 0;
+    margin-top: 15px;
+}
+
+.left-stap-box ul li:before {
+    content: "";
+    border: 1px solid #e6e6e6;
+    background: #e6e6e6;
+    width: 1px;
+    height: 70px;
+    position: absolute;
+    top: 25px;
+    left: 11px;
+    z-index: -1;
+}
+
+.left-stap-box ul li.last-stap:before{
+    display: none;
+}

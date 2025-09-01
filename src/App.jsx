@@ -1,7 +1,7 @@
 // import './App.css'
 import Home from './pages/Home'
 import { BrowserRouter, Route, Routes } from "react-router";
-import { Login, CreateAccount, VerifyOTP, About, Profession, AboutStudio, Steps } from './pages/auth'
+import { Login, CreateAccount, VerifyOTP, About, Profession, AboutStudio, Steps, SocialHandles } from './pages/auth'
 import { Services } from './pages/services';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { CreatServices } from './pages/creat-service';
@@ -24,6 +24,7 @@ function App() {
         <Route path="/steps" element={<Steps />} />
         <Route path="/create-seracie" element={<CreatServices />} />
         <Route path="/service-cards" element={<CardServices />} />
+        <Route path="/SocialHandles" element={<SocialHandles />} />
         <Route path="/customers" element={<Customers />} />
         <Route path="/bookings" element={<Bookings />} />
         <Route path="/dashboard" element={<Dashboard />} />

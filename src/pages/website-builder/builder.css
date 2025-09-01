@@ -1,0 +1,240 @@
+.builder-page .main-content {
+    width: 100%;
+    padding-left: 115px;
+}
+
+.builder-page .nav-logo h1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.builder-page .builder-main-header {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    position: fixed;
+    left: 114px;
+    right: 0;
+    background: #fff;
+    z-index: 99;
+}
+
+.builder-page .device-box button {
+    background: unset;
+    border: unset;
+    padding: 5px;
+    line-height: 10px;
+}
+
+.builder-page .device-box button.active {
+    padding: 10px;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.builder-page .device-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #F5F5F7;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.builder-main-header nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.edit-btn button {
+    background-color: #4E5BAD;
+    border: unset;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 8px;
+    color: #fff;
+    padding: 12px 15px;
+}
+
+
+.device-main-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-list span {
+    font-size: 14px;
+    color: #737480;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.head-list li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #000;
+    /* font-family: "Manrope-medium"; */
+}
+
+.head-list li {
+    margin-bottom: 20px;
+}
+
+.header-list {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.content-sidebar {
+    width: 18%;
+    border-right: 1px solid #eee;
+}
+
+.head-list .title-list-text {
+    color: #00000057;
+    margin-bottom: 5px;
+}
+
+.account-option.active {
+    background-color: unset;
+    border: 2px dashed #dddddd49;
+}
+
+.account-option {
+    background-color: unset;
+    border: 2px dashed #dddddd49;
+    margin-bottom: 10px;
+}
+
+.tempalate-logo small {
+    color: #00000057;
+}
+
+.account-option h6 {
+    color: #000;
+    padding: 8px 0;
+}
+
+.account-type {
+    display: block;
+}
+
+.header-list span {
+    color: #000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.builder-input label {
+    font-size: 14px;
+    color: #999999;
+    padding-bottom: 5px;
+}
+
+.builder-input input,
+.builder-input textarea {
+    width: 100%;
+    padding: 12px 15px;
+    color: #000;
+    border: 1px solid #e6e6e6;
+    border-radius: 10px;
+}
+
+.builder-input input::placeholder,
+.builder-input textarea::placeholder {
+    font-size: 14px;
+    color: #e6e6e6;
+}
+
+.builder-form-box {
+    padding: 15px;
+}
+
+.builder-input {
+    margin-bottom: 20px;
+}
+
+.title-list-text {
+    color: #999;
+}
+
+.title-list-text small {
+    color: #e6e6e6;
+}
+
+.builder-device-box ul {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #F5F5F7;
+    padding: 10px;
+    border-radius: 10px;
+    justify-content: space-between;
+}
+
+.builder-device-box ul li.active {
+    padding: 8px 20px;
+    text-align: center;
+    background: #fff;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.builder-device-box ul li {
+    padding: 8px 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.builder-device-box ul li button {
+    background-color: unset;
+    border: 0;
+}
+
+.photo-option {
+    border-style: solid;
+    padding: 50px 10px;
+}
+
+.photo-option h6 {
+    text-decoration: underline;
+}
+
+.add-photo button {
+    display: block;
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #4E5BAD;
+    color: #4E5BAD;
+    background-color: unset;
+    text-align: left;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.main-content-box{
+    display: flex;
+    padding-top: 88px;
+}
+
+.builder-main-content.desktop-box{
+    width: 100%;
+}
+/* 
+.tablate-box  .page.home-page{
+    width: 991px;
+    margin: auto;
+    display: block;
+}
+
+.tablate-box{
+    margin: auto;
+} */

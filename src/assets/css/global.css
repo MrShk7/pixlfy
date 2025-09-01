@@ -71,3 +71,78 @@
 .auth-page h6 {
   font-family: "MarkoOne-Regular";
 } 
+@font-face {
+  font-family: "Inter-Regular";
+  src: url("../fonts/Inter_28pt-Regular.woff") format("woff");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "MarkoOne-Regular";
+  src: url("../fonts/MarkoOne-Regular.woff") format("woff");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Manrope-Regular";
+  src: url("../fonts/Manrope-VariableFont_wght.woff") format("woff");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Manrope-bold";
+  src: url("../fonts/Manrope-Bold.woff") format("woff");
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Manrope-medium";
+  src: url("../fonts/Manrope-Medium.ttf") format("ttf");
+  font-weight: 500;
+}
+
+/* CSS Variables - available globally */
+:root {
+  --primary-color: #000;
+  --secoudary-color: #4e5bad;
+  --text-color: #737480;
+}
+
+/* Basic reset for auth pages */
+.auth-page * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  outline: none;
+}
+
+.auth-page body {
+  font-family: "Inter-Regular";
+}
+
+.auth-page a {
+  text-decoration: unset;
+}
+
+.auth-page p {
+  margin: 0;
+  padding: 0;
+  color: var(--text-color);
+  font-size: 20px;
+}
+
+.auth-page ol,
+.auth-page ul {
+  margin: 0;
+  padding: 0;
+}
+
+.auth-page h1,
+.auth-page h2,
+.auth-page h3,
+.auth-page h4,
+.auth-page h5,
+.auth-page h6 {
+  font-family: "MarkoOne-Regular";
+} 

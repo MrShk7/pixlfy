@@ -1,0 +1,16 @@
+.asied-bar.builder-asied{
+    width: 114px;
+}
+
+.builder-asied .aside-logo img{
+    width: 50px;
+    height:  50px;
+}
+.builder-asied .nav-list li a{
+    justify-content: center;
+}
+
+.builder-asied .user-box{
+    display: unset;
+    text-align: center;
+}
