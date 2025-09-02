@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router'
 
 const PhotographySection = () => {
   return (
@@ -14,9 +15,9 @@ const PhotographySection = () => {
             </p>
           </div>
           <div className="join-btn common-btn">
-            <a href="#">
+            <Link to="/login">
               Join Now
-            </a>
+            </Link>
           </div>
         </div>
       </div>

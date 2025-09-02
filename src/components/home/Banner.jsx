@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router'
 
 const Banner = () => {
   return (
@@ -18,9 +19,9 @@ const Banner = () => {
             </p>
           </div>
           <div className="banner-btn common-btn">
-            <a href="#">
+            <Link to="/login">
               Get Stated Free
-            </a>
+            </Link>
           </div>
         </div>
       </div>
